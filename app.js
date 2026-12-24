@@ -1,0 +1,1 @@
+/* Schema sites do not use a cart or any network calls. */

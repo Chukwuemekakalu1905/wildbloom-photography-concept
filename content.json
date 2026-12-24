@@ -1,0 +1,988 @@
+{
+  "version": 2,
+  "kind": "schema",
+  "fields": {
+    "name": "Wild Bloom",
+    "brandMark": "✿",
+    "brandSub": "Photography",
+    "place": "Goodyear, Arizona",
+    "locationLabel": "Goodyear, Arizona",
+    "headline": "Love, in full bloom.",
+    "about": "",
+    "summary": "Wild Bloom Photography captures couples, families, elopements, weddings, and everyday moments across the West Valley — photographed with patience, warmth, and one rule above all: spread kindness.",
+    "primaryCtaLabel": "Check your date",
+    "primaryCtaHref": "#book",
+    "secondaryCtaLabel": "See the work",
+    "secondaryCtaHref": "#photos",
+    "bookingNote": "Now booking in Goodyear and the greater Phoenix area · Sessions from $50",
+    "heroImageStyle": "arch",
+    "packagesNav": "Sessions",
+    "packagesTitle": "What Alia shoots",
+    "packagesNote": "Ready when you are — send the inquiry below, call (480) 843-8627, or email alia14meeden@gmail.com. Weddings and events are quoted per event, so tell Alia your date and your idea.",
+    "galleryTitle": "Recent frames",
+    "aboutEyebrow": "About",
+    "aboutHeading": "My story",
+    "aboutBody": "I became interested in photography at a young age, taking photographs of my beautiful family and nature. Over the years my passion continued to grow, and led me to start Wild Bloom Photography. My goal is to capture life's most beautiful moments while creating amazing memories, and I would love for you to join me on this adventure.\n\nSince then the adventure has grown — park walks, couples in love, concerts downtown, and in October 2026, my first wedding. One rule travels with the camera everywhere: spread kindness.\n\nOff the camera, you'll find me filming adventures for Bloomy Adventures on YouTube, and sharing everyday frames at @just.alia.jpg.",
+    "phoneDisplay": "(480) 843-8627",
+    "phoneTel": "+14808438627",
+    "email": "alia14meeden@gmail.com",
+    "address": "",
+    "mapsUrl": "",
+    "facebookUrl": "",
+    "instagramUrl": "https://www.instagram.com/_wildbloom.photography_",
+    "socialHandle": "",
+    "footerBlurb": "Alia Meeden · Goodyear, Arizona",
+    "footerNote": "Concept website prepared by ClearThread. Not the live website of Wild Bloom Photography. Photography © Alia Meeden, shown from her public Instagram portfolio.",
+    "pageTitle": "Wild Bloom Photography — Alia Meeden · Goodyear, Arizona",
+    "headerPlace": "",
+    "navCtaLabel": "Book a session",
+    "navCtaHref": "#book",
+    "packagesEyebrow": "Sessions",
+    "galleryNav": "Gallery",
+    "galleryEyebrow": "The work",
+    "galleryIntro": "Real sessions, real people — a look at what a Wild Bloom gallery feels like.",
+    "aboutNav": "About Alia",
+    "inquiryEyebrow": "Book",
+    "inquiryHeading": "Tell me about your day",
+    "inquiryIntro": "Dates, ideas, questions — send it all. You can also call (480) 843-8627 or email alia14meeden@gmail.com. Prefer Instagram? DMs are always open at @_wildbloom.photography_.",
+    "inquirySubmitLabel": "Send inquiry",
+    "inquiryRecipientEmail": "alia14meeden@gmail.com",
+    "inquiryFormAction": "",
+    "contactNav": "",
+    "seoDescription": "Wild Bloom Photography by Alia Meeden — couples, family shoots, portraits, weddings and events in Goodyear, Arizona. Sessions from $50. Spread kindness.",
+    "inquiryNameLabel": "Your name",
+    "inquiryNamePlaceholder": "",
+    "inquiryContactLabel": "Email or phone",
+    "inquiryContactPlaceholder": "",
+    "inquirySessionLabel": "Session type",
+    "inquiryDateLabel": "Date (or rough idea)",
+    "inquiryDatePlaceholder": "e.g. March 2027, or a specific date",
+    "inquiryMessageLabel": "Tell me more",
+    "inquiryMessagePlaceholder": "Location, who'll be there, the feel you're hoping for…",
+    "contactShowSection": "false"
+  },
+  "fieldsEs": {},
+  "collections": {
+    "packages": [
+      {
+        "id": "couples",
+        "name": "Couples",
+        "price": "$50 · 1 hour",
+        "description": "Engagements, anniversaries, or just-because sessions. Relaxed direction, natural light, and room to be yourselves."
+      },
+      {
+        "id": "family-shoots",
+        "name": "Family Shoots",
+        "price": "$150 · 1 hour",
+        "description": "The whole crew, photographed together — wrangling, laughter, and the quiet in-between moments included at no extra charge."
+      },
+      {
+        "id": "portraits",
+        "name": "Portraits",
+        "price": "$50 · 1 hour",
+        "description": "Park walks, golden-hour portraits, and everyday moments worth keeping — in Goodyear and around the West Valley."
+      },
+      {
+        "id": "weddings-elopements",
+        "name": "Weddings & elopements",
+        "price": "By inquiry",
+        "description": "Intimate celebrations and full wedding days, photographed as they unfold — the vows, the dance, the small hands-and-rings details in between."
+      },
+      {
+        "id": "events-live-music",
+        "name": "Events & live music",
+        "price": "By inquiry",
+        "description": "Concerts and nights out, shot from the crowd — including sets at Crescent Ballroom in downtown Phoenix."
+      }
+    ],
+    "gallery": [
+      {
+        "id": "weddings",
+        "title": "Weddings & elopements",
+        "caption": "From Alia's first wedding shoot — Lisa & Dave, October 20, 2026. An outdoor evening celebration: vows under the arch, a champagne pop, and a dance as the light went down.",
+        "captionPlacement": "below",
+        "link": "",
+        "linkLabel": ""
+      },
+      {
+        "id": "couples",
+        "title": "Couples & everyday moments",
+        "caption": "More work lives on Instagram — @_wildbloom.photography_, updated with every session.",
+        "captionPlacement": "below",
+        "link": "https://www.instagram.com/_wildbloom.photography_",
+        "linkLabel": "@_wildbloom.photography_"
+      }
+    ],
+    "about": [
+      {
+        "id": "youtube",
+        "label": "Bloomy Adventures on YouTube",
+        "url": "https://youtube.com/@bloomyadventures"
+      },
+      {
+        "id": "personal-instagram",
+        "label": "@just.alia.jpg on Instagram",
+        "url": "https://www.instagram.com/just.alia.jpg"
+      }
+    ],
+    "contact": [],
+    "booking": [
+      {
+        "id": "couples",
+        "label": "Couples — $50 / 1 hr"
+      },
+      {
+        "id": "family",
+        "label": "Family Shoot — $150 / 1 hr"
+      },
+      {
+        "id": "portraits",
+        "label": "Portraits — $50 / 1 hr"
+      },
+      {
+        "id": "wedding",
+        "label": "Wedding"
+      },
+      {
+        "id": "elopement",
+        "label": "Elopement"
+      },
+      {
+        "id": "event",
+        "label": "Event / live music"
+      },
+      {
+        "id": "other",
+        "label": "Something else"
+      }
+    ]
+  },
+  "collectionsEs": {},
+  "photos": [
+    {
+      "id": "hero-couple-dancing",
+      "alt": "A couple dancing outdoors at their wedding, the dress caught mid-twirl",
+      "altEs": "",
+      "slot": "hero",
+      "width": 1400,
+      "height": 932,
+      "role": "hero"
+    },
+    {
+      "id": "wedding-arch-embrace",
+      "alt": "Couple embracing under a decorated wooden arch",
+      "altEs": "",
+      "slot": "gallery",
+      "width": 1400,
+      "height": 932,
+      "role": "gallery",
+      "group": "Weddings & elopements"
+    },
+    {
+      "id": "wedding-forehead-moment",
+      "alt": "A quiet moment, standing forehead to forehead",
+      "altEs": "",
+      "slot": "gallery",
+      "width": 1400,
+      "height": 932,
+      "role": "gallery",
+      "group": "Weddings & elopements"
+    },
+    {
+      "id": "wedding-champagne",
+      "alt": "Couple celebrating with champagne",
+      "altEs": "",
+      "slot": "gallery",
+      "width": 1400,
+      "height": 932,
+      "role": "gallery",
+      "group": "Weddings & elopements"
+    },
+    {
+      "id": "wedding-rings-hands",
+      "alt": "Close-up of intertwined hands and wedding rings",
+      "altEs": "",
+      "slot": "gallery",
+      "width": 1400,
+      "height": 1085,
+      "role": "gallery",
+      "group": "Weddings & elopements"
+    },
+    {
+      "id": "couples-park-walk",
+      "alt": "A walk in the park, photographed by Wild Bloom Photography",
+      "altEs": "",
+      "slot": "gallery",
+      "width": 1400,
+      "height": 933,
+      "role": "gallery",
+      "group": "Couples & everyday moments"
+    },
+    {
+      "id": "couples-favorite-frame",
+      "alt": "A favorite frame from a recent session",
+      "altEs": "",
+      "slot": "gallery",
+      "width": 1400,
+      "height": 939,
+      "role": "gallery",
+      "group": "Couples & everyday moments"
+    },
+    {
+      "id": "couples-favorite-portrait",
+      "alt": "A favorite portrait from Alia's portfolio",
+      "altEs": "",
+      "slot": "gallery",
+      "width": 1120,
+      "height": 1400,
+      "role": "gallery",
+      "group": "Couples & everyday moments"
+    },
+    {
+      "id": "couples-portrait",
+      "alt": "Portrait photographed by Wild Bloom Photography",
+      "altEs": "",
+      "slot": "gallery",
+      "width": 1050,
+      "height": 1400,
+      "role": "gallery",
+      "group": "Couples & everyday moments"
+    },
+    {
+      "id": "sessions-live-music",
+      "alt": "Live music photographed under red stage lights",
+      "altEs": "",
+      "slot": "feature",
+      "width": 1400,
+      "height": 935,
+      "role": "feature"
+    },
+    {
+      "id": "about-park-walk",
+      "alt": "A walk in the park, photographed by Wild Bloom Photography",
+      "altEs": "",
+      "slot": "about",
+      "width": 1400,
+      "height": 1044,
+      "role": "about"
+    },
+    {
+      "id": "about-alia-avatar",
+      "alt": "Alia Meeden",
+      "altEs": "",
+      "slot": "avatar",
+      "width": 150,
+      "height": 150,
+      "role": "avatar"
+    }
+  ],
+  "theme": {
+    "bg": "#FAF5EC",
+    "surface": "#FFFDF8",
+    "ink": "#2E4036",
+    "inkSoft": "#4A5D52",
+    "accent": "#C0734F",
+    "accentDark": "#A85D3C",
+    "accentSoft": "#F0DDD2",
+    "secondary": "#8FA98F",
+    "secondarySoft": "#DCE7DC",
+    "line": "#E3DCCB"
+  },
+  "galleryGroups": [
+    {
+      "id": "weddings",
+      "title": "Weddings & elopements",
+      "caption": "From Alia's first wedding shoot — Lisa & Dave, October 20, 2026. An outdoor evening celebration: vows under the arch, a champagne pop, and a dance as the light went down.",
+      "captionPlacement": "below",
+      "link": "",
+      "linkLabel": ""
+    },
+    {
+      "id": "couples",
+      "title": "Couples & everyday moments",
+      "caption": "More work lives on Instagram — @_wildbloom.photography_, updated with every session.",
+      "captionPlacement": "below",
+      "link": "https://www.instagram.com/_wildbloom.photography_",
+      "linkLabel": "@_wildbloom.photography_"
+    }
+  ],
+  "schema": {
+    "version": 1,
+    "preset": "portfolio",
+    "bilingual": false,
+    "sections": [
+      {
+        "id": "hero",
+        "label": "Home",
+        "fields": [
+          {
+            "id": "name",
+            "type": "text",
+            "label": "Studio or artist name",
+            "max": 80,
+            "required": true
+          },
+          {
+            "id": "brandMark",
+            "type": "text",
+            "label": "Brand mark",
+            "max": 8,
+            "required": false
+          },
+          {
+            "id": "brandSub",
+            "type": "text",
+            "label": "Brand second word",
+            "max": 40,
+            "required": false
+          },
+          {
+            "id": "place",
+            "type": "text",
+            "label": "City or area",
+            "max": 80,
+            "required": false
+          },
+          {
+            "id": "locationLabel",
+            "type": "text",
+            "label": "Location label",
+            "max": 80,
+            "required": false
+          },
+          {
+            "id": "headline",
+            "type": "text",
+            "label": "Headline",
+            "max": 140,
+            "required": false
+          },
+          {
+            "id": "about",
+            "type": "multiline",
+            "label": "About",
+            "max": 1200,
+            "required": false
+          },
+          {
+            "id": "summary",
+            "type": "text",
+            "label": "Short summary",
+            "max": 200,
+            "required": false
+          },
+          {
+            "id": "primaryCtaLabel",
+            "type": "text",
+            "label": "Primary button label",
+            "max": 40,
+            "required": false
+          },
+          {
+            "id": "primaryCtaHref",
+            "type": "href",
+            "label": "Primary button link",
+            "max": 400,
+            "required": false
+          },
+          {
+            "id": "secondaryCtaLabel",
+            "type": "text",
+            "label": "Secondary button label",
+            "max": 40,
+            "required": false
+          },
+          {
+            "id": "secondaryCtaHref",
+            "type": "href",
+            "label": "Secondary button link",
+            "max": 400,
+            "required": false
+          },
+          {
+            "id": "bookingNote",
+            "type": "text",
+            "label": "Booking note",
+            "max": 200,
+            "required": false
+          },
+          {
+            "id": "heroImageStyle",
+            "type": "text",
+            "label": "Hero photo style (arch or rounded)",
+            "max": 20,
+            "required": false
+          },
+          {
+            "id": "pageTitle",
+            "type": "text",
+            "label": "Browser title override",
+            "max": 80,
+            "required": false
+          },
+          {
+            "id": "headerPlace",
+            "type": "text",
+            "label": "Header location line",
+            "max": 80,
+            "required": false
+          },
+          {
+            "id": "navCtaLabel",
+            "type": "text",
+            "label": "Header button label",
+            "max": 40,
+            "required": false
+          },
+          {
+            "id": "navCtaHref",
+            "type": "href",
+            "label": "Header button link",
+            "max": 400,
+            "required": false
+          },
+          {
+            "id": "seoDescription",
+            "type": "text",
+            "label": "SEO description",
+            "max": 180,
+            "required": false
+          }
+        ],
+        "collection": null,
+        "photos": {
+          "max": 24,
+          "slots": [
+            {
+              "id": "hero",
+              "label": "Main photo"
+            },
+            {
+              "id": "gallery",
+              "label": "Gallery"
+            },
+            {
+              "id": "about",
+              "label": "About photo"
+            },
+            {
+              "id": "avatar",
+              "label": "Avatar"
+            },
+            {
+              "id": "feature",
+              "label": "Feature photo"
+            }
+          ]
+        }
+      },
+      {
+        "id": "theme",
+        "label": "Colors",
+        "fields": [
+          {
+            "id": "bg",
+            "type": "color",
+            "label": "Background",
+            "max": 7,
+            "required": false
+          },
+          {
+            "id": "surface",
+            "type": "color",
+            "label": "Surface",
+            "max": 7,
+            "required": false
+          },
+          {
+            "id": "ink",
+            "type": "color",
+            "label": "Ink",
+            "max": 7,
+            "required": false
+          },
+          {
+            "id": "inkSoft",
+            "type": "color",
+            "label": "Soft ink",
+            "max": 7,
+            "required": false
+          },
+          {
+            "id": "accent",
+            "type": "color",
+            "label": "Accent",
+            "max": 7,
+            "required": false
+          },
+          {
+            "id": "accentDark",
+            "type": "color",
+            "label": "Dark accent",
+            "max": 7,
+            "required": false
+          },
+          {
+            "id": "accentSoft",
+            "type": "color",
+            "label": "Soft accent",
+            "max": 7,
+            "required": false
+          },
+          {
+            "id": "secondary",
+            "type": "color",
+            "label": "Secondary",
+            "max": 7,
+            "required": false
+          },
+          {
+            "id": "secondarySoft",
+            "type": "color",
+            "label": "Soft secondary",
+            "max": 7,
+            "required": false
+          },
+          {
+            "id": "line",
+            "type": "color",
+            "label": "Line",
+            "max": 7,
+            "required": false
+          }
+        ],
+        "collection": null,
+        "photos": null
+      },
+      {
+        "id": "packages",
+        "label": "Packages",
+        "fields": [
+          {
+            "id": "packagesNav",
+            "type": "text",
+            "label": "Sessions menu label",
+            "max": 40,
+            "required": false
+          },
+          {
+            "id": "packagesEyebrow",
+            "type": "text",
+            "label": "Sessions eyebrow",
+            "max": 80,
+            "required": false
+          },
+          {
+            "id": "packagesTitle",
+            "type": "text",
+            "label": "Sessions heading",
+            "max": 140,
+            "required": false
+          },
+          {
+            "id": "packagesNote",
+            "type": "text",
+            "label": "Booking or contact note",
+            "max": 200,
+            "required": false
+          }
+        ],
+        "collection": {
+          "max": 12,
+          "itemLabel": "package",
+          "fields": [
+            {
+              "id": "name",
+              "type": "text",
+              "label": "Package name",
+              "max": 80,
+              "required": true
+            },
+            {
+              "id": "description",
+              "type": "multiline",
+              "label": "Description",
+              "max": 400,
+              "required": false
+            },
+            {
+              "id": "price",
+              "type": "text",
+              "label": "Price or note",
+              "max": 40,
+              "required": false
+            }
+          ]
+        },
+        "photos": null
+      },
+      {
+        "id": "gallery",
+        "label": "Gallery",
+        "fields": [
+          {
+            "id": "galleryNav",
+            "type": "text",
+            "label": "Gallery menu label",
+            "max": 40,
+            "required": false
+          },
+          {
+            "id": "galleryEyebrow",
+            "type": "text",
+            "label": "Gallery eyebrow",
+            "max": 80,
+            "required": false
+          },
+          {
+            "id": "galleryTitle",
+            "type": "text",
+            "label": "Gallery heading",
+            "max": 140,
+            "required": false
+          },
+          {
+            "id": "galleryIntro",
+            "type": "multiline",
+            "label": "Gallery intro",
+            "max": 280,
+            "required": false
+          }
+        ],
+        "collection": {
+          "max": 12,
+          "itemLabel": "gallery group",
+          "fields": [
+            {
+              "id": "title",
+              "type": "text",
+              "label": "Group title",
+              "max": 80,
+              "required": true
+            },
+            {
+              "id": "caption",
+              "type": "multiline",
+              "label": "Caption",
+              "max": 240,
+              "required": false
+            },
+            {
+              "id": "captionPlacement",
+              "type": "text",
+              "label": "Caption placement (above or below)",
+              "max": 12,
+              "required": false
+            },
+            {
+              "id": "link",
+              "type": "href",
+              "label": "Optional link",
+              "max": 400,
+              "required": false
+            },
+            {
+              "id": "linkLabel",
+              "type": "text",
+              "label": "Link label",
+              "max": 40,
+              "required": false
+            }
+          ]
+        },
+        "photos": null
+      },
+      {
+        "id": "about",
+        "label": "About",
+        "fields": [
+          {
+            "id": "aboutNav",
+            "type": "text",
+            "label": "About menu label",
+            "max": 40,
+            "required": false
+          },
+          {
+            "id": "aboutEyebrow",
+            "type": "text",
+            "label": "About eyebrow",
+            "max": 80,
+            "required": false
+          },
+          {
+            "id": "aboutHeading",
+            "type": "text",
+            "label": "About heading",
+            "max": 140,
+            "required": false
+          },
+          {
+            "id": "aboutBody",
+            "type": "multiline",
+            "label": "About body",
+            "max": 1200,
+            "required": false
+          }
+        ],
+        "collection": {
+          "max": 8,
+          "itemLabel": "link",
+          "fields": [
+            {
+              "id": "label",
+              "type": "text",
+              "label": "Link label",
+              "max": 40,
+              "required": true
+            },
+            {
+              "id": "url",
+              "type": "url",
+              "label": "Link",
+              "max": 400,
+              "required": true
+            }
+          ]
+        },
+        "photos": null
+      },
+      {
+        "id": "booking",
+        "label": "Book",
+        "fields": [
+          {
+            "id": "inquiryEyebrow",
+            "type": "text",
+            "label": "Inquiry eyebrow",
+            "max": 80,
+            "required": false
+          },
+          {
+            "id": "inquiryHeading",
+            "type": "text",
+            "label": "Inquiry heading",
+            "max": 140,
+            "required": false
+          },
+          {
+            "id": "inquiryIntro",
+            "type": "multiline",
+            "label": "Inquiry intro",
+            "max": 400,
+            "required": false
+          },
+          {
+            "id": "inquirySubmitLabel",
+            "type": "text",
+            "label": "Inquiry button label",
+            "max": 40,
+            "required": false
+          },
+          {
+            "id": "inquiryRecipientEmail",
+            "type": "email",
+            "label": "Inquiry recipient email",
+            "max": 254,
+            "required": false
+          },
+          {
+            "id": "inquiryFormAction",
+            "type": "url",
+            "label": "Inquiry form action",
+            "max": 400,
+            "required": false
+          },
+          {
+            "id": "inquiryNameLabel",
+            "type": "text",
+            "label": "Name field label",
+            "max": 40,
+            "required": false
+          },
+          {
+            "id": "inquiryNamePlaceholder",
+            "type": "text",
+            "label": "Name field placeholder",
+            "max": 80,
+            "required": false
+          },
+          {
+            "id": "inquiryContactLabel",
+            "type": "text",
+            "label": "Contact field label",
+            "max": 40,
+            "required": false
+          },
+          {
+            "id": "inquiryContactPlaceholder",
+            "type": "text",
+            "label": "Contact field placeholder",
+            "max": 80,
+            "required": false
+          },
+          {
+            "id": "inquirySessionLabel",
+            "type": "text",
+            "label": "Session field label",
+            "max": 40,
+            "required": false
+          },
+          {
+            "id": "inquiryDateLabel",
+            "type": "text",
+            "label": "Date field label",
+            "max": 40,
+            "required": false
+          },
+          {
+            "id": "inquiryDatePlaceholder",
+            "type": "text",
+            "label": "Date field placeholder",
+            "max": 80,
+            "required": false
+          },
+          {
+            "id": "inquiryMessageLabel",
+            "type": "text",
+            "label": "Message field label",
+            "max": 40,
+            "required": false
+          },
+          {
+            "id": "inquiryMessagePlaceholder",
+            "type": "text",
+            "label": "Message field placeholder",
+            "max": 80,
+            "required": false
+          }
+        ],
+        "collection": {
+          "max": 12,
+          "itemLabel": "session option",
+          "fields": [
+            {
+              "id": "label",
+              "type": "text",
+              "label": "Option label",
+              "max": 80,
+              "required": true
+            }
+          ]
+        },
+        "photos": null
+      },
+      {
+        "id": "contact",
+        "label": "Contact",
+        "fields": [
+          {
+            "id": "phoneDisplay",
+            "type": "phone",
+            "label": "Phone as customers should see it",
+            "max": 40,
+            "required": false
+          },
+          {
+            "id": "phoneTel",
+            "type": "tel",
+            "label": "Dialable phone with country code",
+            "max": 20,
+            "required": false
+          },
+          {
+            "id": "email",
+            "type": "email",
+            "label": "Email",
+            "max": 254,
+            "required": false
+          },
+          {
+            "id": "address",
+            "type": "multiline",
+            "label": "Address",
+            "max": 240,
+            "required": false
+          },
+          {
+            "id": "mapsUrl",
+            "type": "map",
+            "label": "Map link",
+            "max": 400,
+            "required": false
+          },
+          {
+            "id": "facebookUrl",
+            "type": "facebook",
+            "label": "Facebook link",
+            "max": 400,
+            "required": false
+          },
+          {
+            "id": "instagramUrl",
+            "type": "instagram",
+            "label": "Instagram link",
+            "max": 400,
+            "required": false
+          },
+          {
+            "id": "socialHandle",
+            "type": "social",
+            "label": "Social handle",
+            "max": 31,
+            "required": false
+          },
+          {
+            "id": "footerBlurb",
+            "type": "text",
+            "label": "Footer line",
+            "max": 140,
+            "required": false
+          },
+          {
+            "id": "footerNote",
+            "type": "multiline",
+            "label": "Footer note",
+            "max": 280,
+            "required": false
+          },
+          {
+            "id": "contactNav",
+            "type": "text",
+            "label": "Contact menu label",
+            "max": 40,
+            "required": false
+          },
+          {
+            "id": "contactShowSection",
+            "type": "text",
+            "label": "Show contact section (true or false)",
+            "max": 8,
+            "required": false
+          }
+        ],
+        "collection": {
+          "max": 8,
+          "itemLabel": "link",
+          "fields": [
+            {
+              "id": "label",
+              "type": "text",
+              "label": "Link label",
+              "max": 40,
+              "required": true
+            },
+            {
+              "id": "url",
+              "type": "url",
+              "label": "Link",
+              "max": 400,
+              "required": true
+            }
+          ]
+        },
+        "photos": null
+      }
+    ]
+  }
+}
